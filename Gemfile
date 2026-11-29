@@ -63,6 +63,6 @@ group :development do
   gem "web-console"
 end
 
-gem "inertia_rails", "~> 3.23"
+gem "inertia_rails", "~> 3.24"
 
 gem "vite_rails", "~> 3.11"
